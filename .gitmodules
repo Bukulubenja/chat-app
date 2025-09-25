@@ -1,0 +1,3 @@
+[submodule "greet-module"]
+	path = greet-module
+	url = https://github.com/Bukulubenja/greet-module.git
